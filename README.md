@@ -1,6 +1,6 @@
 # RGMDA
 
-Code and data for PGLR-MDA.
+Code and data for RGMDA.
 
 ## Environment
 
