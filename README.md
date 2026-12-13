@@ -1,4 +1,4 @@
-# PGLR-MDA
+# RGMDA
 
 Code and data for PGLR-MDA.
 
